@@ -2,7 +2,7 @@
 Contributors: wpdevteam, asif2bd, re_enter_rupok, scottnelle
 Tags: 301 redirect, redirects, url redirect, seo redirects, wildcard redirect
 Requires at least: 5.3
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 2.1.2
 License: GPL-2.0-or-later
