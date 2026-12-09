@@ -3,6 +3,8 @@
 .gitattributes
 .distignore
 package-lock.json
+package.json
+yarn.lock
 .git
 node_modules
 composer.lock
